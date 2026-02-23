@@ -11,6 +11,7 @@ import Vision
 import CoreImage
 import ImageIO
 
+// MARK: - Helper
 struct PhotoItem {
     var originalImage: UIImage
     var processedImage: UIImage?
